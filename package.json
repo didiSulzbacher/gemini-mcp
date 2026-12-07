@@ -1,0 +1,19 @@
+{
+  "name": "jifiti-gemini-mcp",
+  "version": "1.0.0",
+  "description": "Minimal MCP server that lets Claude Desktop ask Google Gemini a question.",
+  "private": true,
+  "type": "module",
+  "main": "server.mjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@google/genai": "3.7.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}
